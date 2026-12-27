@@ -66,8 +66,8 @@ training_args = TrainingArguments(
     num_train_epochs=1,
     weight_decay=0.01,
     logging_dir="/content/logs",                   # For TensorBoard logs
-    save_strategy="epoch",                         # Save after each epoch
-    save_total_limit=1,                            # Keep only the last checkpoint
+    save_strategy="epoch",                         # Saves after each epoch
+    save_total_limit=1,                            # Keeps only the last checkpoint
     report_to="none"                               # Disable W&B or other integrations
 )
 
@@ -83,7 +83,7 @@ trainer = Trainer(
 trainer.train()
 
 # ========================
-# Now extract ANN outputs
+# extract ANN outputs
 # ========================
 
 def extract_features(model, dataset):
